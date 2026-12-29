@@ -1,0 +1,8 @@
+
+try{initNavigation()}catch(e){console.error(e)}
+try{initCart()}catch(e){console.error(e)}
+try{initForms()}catch(e){console.error(e)}
+try{initAccount()}catch(e){console.error(e)}
+try{initPreviews()}catch(e){console.error(e)}
+try{initMarket()}catch(e){console.error(e)}
+document.documentElement.classList.add("js");

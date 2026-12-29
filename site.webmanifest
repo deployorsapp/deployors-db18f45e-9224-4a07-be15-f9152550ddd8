@@ -1,0 +1,8 @@
+{
+  "name": "سوقنا | سوق واحد، قصص كثيرة",
+  "short_name": "سوقنا | سوق ",
+  "start_url": "./index.html",
+  "display": "browser",
+  "lang": "ar",
+  "dir": "rtl"
+}
