@@ -18,6 +18,7 @@
 - `styles/home.css`
 - `styles/wizard.css`
 - `styles/merchant.css`
+- `styles/account.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`

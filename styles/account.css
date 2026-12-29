@@ -1,0 +1,2 @@
+
+.account-wrap{max-width:660px}.account-section{margin-top:2rem}.account-section h2{margin-bottom:1rem;font-size:1.5rem}.account-panel{padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}.account-panel .field input{background:var(--bg)}.account-actions{display:flex;gap:.75rem;flex-wrap:wrap}.field-error{color:#b33b35;font-size:.85rem}.account-email{overflow-wrap:anywhere}
