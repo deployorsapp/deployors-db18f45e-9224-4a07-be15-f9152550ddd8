@@ -15,10 +15,9 @@
 - `styles/tokens.css`
 - `styles/base.css`
 - `styles/layout.css`
-- `styles/hero.css`
-- `styles/components.css`
+- `styles/home.css`
 - `styles/wizard.css`
-- `styles/checklist.css`
+- `styles/merchant.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -33,6 +32,7 @@
 - `scripts/checklist.js`
 - `scripts/forms.js`
 - `scripts/account.js`
+- `scripts/merchant.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`
 
