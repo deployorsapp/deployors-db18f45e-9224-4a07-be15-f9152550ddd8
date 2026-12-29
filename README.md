@@ -18,6 +18,7 @@
 - `styles/hero.css`
 - `styles/components.css`
 - `styles/wizard.css`
+- `styles/checklist.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -29,6 +30,7 @@
 - `scripts/market.js`
 - `scripts/cart.js`
 - `scripts/wizard.js`
+- `scripts/checklist.js`
 - `scripts/forms.js`
 - `scripts/account.js`
 - `scripts/app.js`
