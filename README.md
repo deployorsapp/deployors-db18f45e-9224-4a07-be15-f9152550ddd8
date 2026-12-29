@@ -17,6 +17,7 @@
 - `styles/layout.css`
 - `styles/hero.css`
 - `styles/components.css`
+- `styles/wizard.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -27,9 +28,9 @@
 - `scripts/navigation.js`
 - `scripts/market.js`
 - `scripts/cart.js`
+- `scripts/wizard.js`
 - `scripts/forms.js`
 - `scripts/account.js`
-- `scripts/previews.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`
 
